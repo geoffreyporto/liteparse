@@ -46,10 +46,13 @@ pub mod utils;
 // Re-export main types for convenience
 pub use core::{ConfigBuilder, CoreError, ParsedDocument, ProcessingConfig};
 
-use engines::{LopdfEngine, PdfEngine, PdfInput, PdfiumEngine};
+use engines::{LopdfEngine, OcrEngine, PdfEngine, PdfInput, PdfiumEngine, TesseractEngine};
 use output::{format_json, format_text};
 use processing::traits::{GridProjector, TextCleaner};
-use processing::{GridProjectorImpl, TextCleanerImpl};
+use processing::{
+    merge_ocr_with_native, process_page_ocr, GridProjectorImpl, OcrProcessorConfig,
+    TextCleanerImpl,
+};
 
 /// Main parser orchestrator.
 ///
@@ -67,6 +70,8 @@ use processing::{GridProjectorImpl, TextCleanerImpl};
 pub struct LiteParse {
     config: ProcessingConfig,
     pdf_engine: Box<dyn PdfEngine>,
+    ocr_engine: Option<Box<dyn OcrEngine>>,
+    ocr_config: OcrProcessorConfig,
 }
 
 impl LiteParse {
@@ -83,6 +88,73 @@ impl LiteParse {
             .ok()
             .map(|v| matches!(v.as_str(), "1" | "true" | "TRUE" | "yes" | "YES"))
             .unwrap_or(false)
+    }
+
+    /// Renders pages via PDFium for OCR processing.
+    ///
+    /// Re-loads the document to access PDFium pages and renders each to PNG.
+    fn render_pages_for_ocr(
+        &self,
+        input: &PdfInput,
+        page_data: &mut [processing::traits::PageData],
+    ) -> Result<(), CoreError> {
+        use crate::processing::ocr_region_detection::detect_ocr_regions;
+
+        // Check if any pages actually need OCR
+        let needs_ocr: Vec<usize> = page_data
+            .iter()
+            .enumerate()
+            .filter(|(_, page)| {
+                let regions = detect_ocr_regions(page, self.ocr_config.text_density_threshold);
+                !regions.is_empty()
+            })
+            .map(|(i, _)| i)
+            .collect();
+
+        if needs_ocr.is_empty() {
+            return Ok(());
+        }
+
+        // Re-bind PDFium and load document for rendering
+        let pdfium = PdfiumEngine::bind_pdfium_static()?;
+        let doc = match input {
+            PdfInput::FilePath(path) => pdfium
+                .load_pdf_from_file(path, None)
+                .map_err(|e| CoreError::PdfParsing(format!("Render load failed: {e}")))?,
+            PdfInput::Bytes(bytes) => pdfium
+                .load_pdf_from_byte_vec(bytes.clone(), None)
+                .map_err(|e| CoreError::PdfParsing(format!("Render load failed: {e}")))?,
+        };
+
+        let dpi = self.ocr_config.render_dpi;
+
+        for idx in needs_ocr {
+            let page_num = page_data[idx].page_number;
+            let page_index = page_num.saturating_sub(1);
+
+            let Ok(page_idx_u16) = u16::try_from(page_index) else {
+                continue;
+            };
+
+            let Ok(page) = doc.pages().get(page_idx_u16) else {
+                continue;
+            };
+
+            match PdfiumEngine::render_page_to_png(&page, dpi) {
+                Ok((png_data, width_px, height_px)) => {
+                    page_data[idx].rendered_image =
+                        Some(processing::traits::RenderedPage {
+                            png_data,
+                            width_px,
+                            height_px,
+                            dpi,
+                        });
+                }
+                Err(_) => continue, // Skip rendering failures silently
+            }
+        }
+
+        Ok(())
     }
 
     fn estimate_extraction_quality(page_data: &[processing::traits::PageData]) -> f64 {
@@ -126,9 +198,16 @@ impl LiteParse {
             Err(_) => Box::new(LopdfEngine::new()),
         };
 
+        // Auto-detect OCR engine (Tesseract if available)
+        let ocr_engine: Option<Box<dyn OcrEngine>> = TesseractEngine::new()
+            .ok()
+            .map(|e| Box::new(e) as Box<dyn OcrEngine>);
+
         Self {
             config,
             pdf_engine,
+            ocr_engine,
+            ocr_config: OcrProcessorConfig::default(),
         }
     }
 
@@ -138,7 +217,26 @@ impl LiteParse {
         Self {
             config,
             pdf_engine: engine,
+            ocr_engine: None,
+            ocr_config: OcrProcessorConfig::default(),
         }
+    }
+
+    /// Enables selective OCR with the given configuration.
+    ///
+    /// OCR will process text-sparse regions (embedded images with text).
+    /// Requires a Tesseract installation or custom OCR engine.
+    #[must_use]
+    pub fn with_ocr(mut self, ocr_config: OcrProcessorConfig) -> Self {
+        self.ocr_config = ocr_config;
+        self
+    }
+
+    /// Sets a custom OCR engine.
+    #[must_use]
+    pub fn with_ocr_engine(mut self, engine: Box<dyn OcrEngine>) -> Self {
+        self.ocr_engine = Some(engine);
+        self
     }
 
     /// Returns the current configuration.
@@ -216,6 +314,25 @@ impl LiteParse {
                 let fallback_engine = LopdfEngine::new();
                 let fallback_doc = fallback_engine.load_document(input)?;
                 page_data = fallback_doc.extract_all_pages(max_pages, target_pages)?;
+            }
+        }
+
+        // Step 3b: Selective OCR on text-sparse regions
+        if self.ocr_config.enabled {
+            if let Some(ocr_engine) = &self.ocr_engine {
+                // Render pages that need OCR (only via PDFium engine)
+                if self.pdf_engine.name() == "pdfium" {
+                    self.render_pages_for_ocr(input, &mut page_data)?;
+                }
+
+                for page in &mut page_data {
+                    let ocr_items =
+                        process_page_ocr(page, ocr_engine.as_ref(), &self.ocr_config)?;
+                    if !ocr_items.is_empty() {
+                        let native = std::mem::take(&mut page.text_items);
+                        page.text_items = merge_ocr_with_native(native, ocr_items);
+                    }
+                }
             }
         }
 

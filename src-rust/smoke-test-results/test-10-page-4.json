@@ -4,8 +4,8 @@ Pages extracted: 1
 Total pages: 8
 Title: None
 Author: Some("Garcia Tello, Omar David [LF-RB]")
-Parse time: 154.62ms
-Total time: 155.01ms
+Parse time: 160.03ms
+Total time: 160.42ms
 Text items: 213
 
 {
@@ -48,7 +48,7 @@ Text items: 213
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "Arial-BoldMT",
+          "font_name": "ArialMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -3469,7 +3469,7 @@ Text items: 213
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "Arial-BoldMT",
+            "font_name": "ArialMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -8999,10 +8999,10 @@ Text items: 213
     "target_pages": "4"
   },
   "stats": {
-    "total_time_ms": 155.007,
-    "parse_time_ms": 154.61675,
+    "total_time_ms": 160.41675,
+    "parse_time_ms": 160.028959,
     "ocr_time_ms": 0.0,
-    "projection_time_ms": 0.364041,
+    "projection_time_ms": 0.364209,
     "text_items_count": 213,
     "images_processed": 0,
     "ocr_results_count": 0,

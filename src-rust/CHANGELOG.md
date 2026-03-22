@@ -10,12 +10,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - `src/engines/pdf/pdfium.rs`: new PDFium-first engine implementation with runtime binding and `lopdf` fallback at parser initialization.
 - `src-rust/scripts/layout_similarity.py`: layout-aware similarity utility for smoke-gate benchmarking against reference output.
-- `src/processing/ocr_region_detection.rs` (Phase 3): Grid-cell density analysis to detect text-sparse regions requiring OCR (7 tests, ~200 LOC).
+- `src/processing/ocr_region_detection.rs` (Phase 3): Grid-cell density analysis to detect text-sparse regions requiring OCR (3 tests, ~200 LOC).
 - `src/processing/ocr_processor.rs` (Phase 3): OCR result merging and deduplication against native text items by spatial overlap (4 tests, ~150 LOC).
+- `src/engines/ocr/tesseract.rs` (Phase 4): Tesseract CLI OCR engine — invokes system `tesseract` binary with TSV output parsing for bounding boxes and confidence scores (5 tests, ~230 LOC).
+- `src/engines/pdf/pdfium.rs`: `render_page_to_png()` method for rendering PDF pages to PNG image bytes at configurable DPI via PDFium's native rendering pipeline.
+- `src/processing/traits.rs`: `RenderedPage` struct for carrying pre-rendered page images through the pipeline.
+- `src/bin/liteparse.rs`: `--ocr`, `--ocr-lang`, `--ocr-dpi` CLI flags for enabling selective OCR.
 
 ### Changed
 - `src/lib.rs`: parser now executes the real processing pipeline (`build_bbox` + `project_pages_to_grid` + `clean_raw_text`) instead of naive newline joins.
-- `src/processing/mod.rs` (Phase 3): Added exports for `detect_ocr_regions`, `OcrRegion`, `merge_ocr_with_native`, `OcrProcessorConfig` to enable selective OCR integration.
+- `src/processing/mod.rs` (Phase 3): Added exports for `detect_ocr_regions`, `OcrRegion`, `merge_ocr_with_native`, `process_page_ocr`, `OcrProcessorConfig`.
+- `src/lib.rs` (Phase 4): Full selective OCR pipeline — renders sparse pages via PDFium, runs Tesseract on sparse regions, merges OCR results with native text items. Enabled via `with_ocr()` builder.
+- `src/lib.rs` (Phase 4): `render_pages_for_ocr()` — selectively renders only pages with detected text-sparse regions, avoiding unnecessary rendering.
+- `src/lib.rs` (Phase 4): Auto-detects Tesseract engine at `LiteParse::new()` (optional; gracefully disables OCR if not found).
+- `src/engines/ocr/mod.rs` (Phase 4): Added `TesseractEngine` export.
+- `Cargo.toml` (Phase 4): Added `image` (PNG encoding) and `tempfile` (OCR I/O) dependencies.
 - `src/lib.rs`: added temporary PDFium quality gate fallback (`LITEPARSE_PDFIUM_QUALITY_GATE`) to route fragmented extraction back to `lopdf` until PDFium layout fidelity is stable.
 - `src/engines/pdf/lopdf.rs`: improved fallback extraction using content-stream text operators (`Tm`, `Td`, `Tj`, `TJ`) to preserve spatial coordinates.
 - `src/engines/pdf/pdfium.rs`: implemented glyph-to-runs normalization (line clustering + font-aware word/run splitting + merged bbox/font metadata) so PDFium emits layout-ready `TextItem`s instead of raw per-glyph fragments.
@@ -32,10 +41,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `src/bin/liteparse.rs`: fixed `--format text` so stdout returns projected text rather than forced JSON.
 - `src-rust/smoke-tests.sh`: added first-page layout baseline output and optional similarity gate (`ENFORCE_LAYOUT_GATE=1` to enforce threshold).
 
-### Phase 3 (In Progress)
+### Phase 4 (Complete)
+- Tesseract CLI OCR engine with TSV parsing
+- PDFium page-to-PNG rendering at configurable DPI
+- Full selective OCR pipeline: region detection → rendering → OCR → merge
+- CLI flags: `--ocr`, `--ocr-lang`, `--ocr-dpi`
+- Auto-detection of Tesseract binary at parser initialization
+
+### Phase 3 (Complete)
 - `src/processing/ocr_region_detection.rs` - Text-sparse region detection via grid-cell density analysis
 - `src/processing/ocr_processor.rs` - OCR result merging and deduplication with native PDF text
-- Architecture support for selective OCR on embedded images (rendering + OCR engine invocation deferred to Phase 4)
 
 ### Phase 2 (Complete)
 - `clean_text.rs` - Text cleanup and margin detection

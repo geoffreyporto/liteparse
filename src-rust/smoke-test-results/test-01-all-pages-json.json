@@ -4,8 +4,8 @@ Pages extracted: 8
 Total pages: 8
 Title: None
 Author: Some("Garcia Tello, Omar David [LF-RB]")
-Parse time: 229.12ms
-Total time: 231.35ms
+Parse time: 341.19ms
+Total time: 345.15ms
 Text items: 1121
 
 {
@@ -11086,7 +11086,7 @@ Text items: 1121
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "Arial-BoldMT",
+          "font_name": "ArialMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -14443,7 +14443,7 @@ Text items: 1121
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "Arial-BoldMT",
+            "font_name": "ArialMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -19881,7 +19881,7 @@ Text items: 1121
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "Arial-BoldMT",
+          "font_name": "ArialMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -23302,7 +23302,7 @@ Text items: 1121
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "Arial-BoldMT",
+            "font_name": "ArialMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -28844,7 +28844,7 @@ Text items: 1121
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "Arial-BoldMT",
+          "font_name": "ArialMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -32265,7 +32265,7 @@ Text items: 1121
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "Arial-BoldMT",
+            "font_name": "ArialMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -44780,7 +44780,7 @@ Text items: 1121
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "ArialMT",
+          "font_name": "Arial-BoldMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -44975,7 +44975,7 @@ Text items: 1121
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "ArialMT",
+            "font_name": "Arial-BoldMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -45317,7 +45317,7 @@ Text items: 1121
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "ArialMT",
+          "font_name": "Arial-BoldMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -46066,7 +46066,7 @@ Text items: 1121
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "ArialMT",
+            "font_name": "Arial-BoldMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -47254,10 +47254,10 @@ Text items: 1121
     "target_pages": null
   },
   "stats": {
-    "total_time_ms": 231.351875,
-    "parse_time_ms": 229.122625,
+    "total_time_ms": 345.15333300000003,
+    "parse_time_ms": 341.18975,
     "ocr_time_ms": 0.0,
-    "projection_time_ms": 2.122458,
+    "projection_time_ms": 3.645541,
     "text_items_count": 1121,
     "images_processed": 0,
     "ocr_results_count": 0,

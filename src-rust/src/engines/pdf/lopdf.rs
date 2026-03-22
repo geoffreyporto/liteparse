@@ -190,6 +190,7 @@ impl PdfDocument for LopdfDocument {
             text_items,
             images: vec![],
             rotation,
+            rendered_image: None,
         })
     }
 

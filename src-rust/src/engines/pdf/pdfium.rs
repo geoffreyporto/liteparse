@@ -43,6 +43,11 @@ impl PdfiumEngine {
         Ok(Self)
     }
 
+    /// Binds to the PDFium library (public for rendering in lib.rs).
+    pub fn bind_pdfium_static() -> CoreResult<Pdfium> {
+        Self::bind_pdfium()
+    }
+
     fn bind_pdfium() -> CoreResult<Pdfium> {
         let env_path = std::env::var("LITEPARSE_PDFIUM_LIB_PATH").ok();
         let known_paths = [
@@ -494,6 +499,28 @@ impl PdfiumEngine {
         runs
     }
 
+    /// Renders a PDF page to PNG bytes at the specified DPI.
+    ///
+    /// Uses PDFium's native rendering pipeline with `image` crate for PNG encoding.
+    pub fn render_page_to_png(page: &PdfPage, dpi: u32) -> CoreResult<(Vec<u8>, u32, u32)> {
+        let scale = dpi as f64 / 72.0;
+        let width = (f64::from(page.width().value) * scale) as i32;
+        let height = (f64::from(page.height().value) * scale) as i32;
+
+        let bitmap = page
+            .render(width, height, None)
+            .map_err(|e| CoreError::PdfParsing(format!("Failed to render page: {e}")))?;
+
+        let dyn_image = bitmap.as_image();
+
+        let mut png_buf = std::io::Cursor::new(Vec::new());
+        dyn_image
+            .write_to(&mut png_buf, image::ImageFormat::Png)
+            .map_err(|e| CoreError::PdfParsing(format!("Failed to encode PNG: {e}")))?;
+
+        Ok((png_buf.into_inner(), width as u32, height as u32))
+    }
+
     fn extract_text_items(page: &PdfPage, page_num: usize, page_rotation: f64) -> Vec<TextItem> {
         let Ok(text_page) = page.text() else {
             return Vec::new();
@@ -619,6 +646,7 @@ impl PdfEngine for PdfiumEngine {
                 text_items: Self::extract_text_items(&page, page_num, rotation),
                 images: vec![],
                 rotation,
+                rendered_image: None,
             });
         }
 

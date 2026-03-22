@@ -139,6 +139,7 @@ mod tests {
             text_items: vec![],
             images: vec![],
             rotation: 0.0,
+            rendered_image: None,
         };
 
         let regions = detect_ocr_regions(&page, 0.15);
@@ -184,6 +185,7 @@ mod tests {
             text_items,
             images: vec![],
             rotation: 0.0,
+            rendered_image: None,
         };
 
         let regions = detect_ocr_regions(&page, 0.15);
@@ -213,6 +215,7 @@ mod tests {
             text_items: vec![sparse_text],
             images: vec![],
             rotation: 0.0,
+            rendered_image: None,
         };
 
         let regions = detect_ocr_regions(&page, 0.15);

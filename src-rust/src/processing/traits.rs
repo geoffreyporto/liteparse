@@ -431,6 +431,22 @@ pub struct PageData {
     pub images: Vec<ImageData>,
     /// Page rotation from PDF metadata (0, 90, 180, 270)
     pub rotation: f64,
+    /// Rendered page image as PNG bytes (for selective OCR).
+    /// Populated by PDFium engine when OCR is enabled.
+    pub rendered_image: Option<RenderedPage>,
+}
+
+/// Pre-rendered page image for OCR processing.
+#[derive(Debug, Clone)]
+pub struct RenderedPage {
+    /// PNG image bytes.
+    pub png_data: Vec<u8>,
+    /// Image width in pixels.
+    pub width_px: u32,
+    /// Image height in pixels.
+    pub height_px: u32,
+    /// DPI used for rendering.
+    pub dpi: u32,
 }
 
 // =============================================================================

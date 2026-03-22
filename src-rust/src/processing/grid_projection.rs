@@ -1390,6 +1390,7 @@ mod tests {
             text_items: items,
             images: vec![],
             rotation: 0.0,
+            rendered_image: None,
         }
     }
 
@@ -1573,6 +1574,7 @@ mod tests {
                 text_items: vec![text_item(50.0, 100.0, 80.0, 15.0, "Page2")],
                 images: vec![],
                 rotation: 0.0,
+                rendered_image: None,
             },
         ];
 

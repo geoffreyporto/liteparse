@@ -22,7 +22,7 @@ pub use bbox::BboxBuilderImpl;
 pub use clean_text::TextCleanerImpl;
 pub use grid_projection::GridProjectorImpl;
 pub use markup_utils::MarkupTaggerImpl;
-pub use ocr_processor::{merge_ocr_with_native, OcrProcessorConfig};
+pub use ocr_processor::{merge_ocr_with_native, process_page_ocr, OcrProcessorConfig};
 pub use ocr_region_detection::{detect_ocr_regions, OcrRegion};
 pub use ocr_utils::OcrProcessorImpl;
 pub use text_utils::TextTransformerImpl;

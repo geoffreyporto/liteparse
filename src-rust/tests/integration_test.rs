@@ -47,6 +47,7 @@ fn create_sample_pdf() -> Vec<PageData> {
             ],
             images: vec![],
             rotation: 0.0,
+            rendered_image: None,
         },
         // Page 2: Single text item
         PageData {
@@ -66,6 +67,7 @@ fn create_sample_pdf() -> Vec<PageData> {
             }],
             images: vec![],
             rotation: 0.0,
+            rendered_image: None,
         },
     ]
 }
@@ -174,6 +176,7 @@ fn test_page_with_multiple_lines() {
         ],
         images: vec![],
         rotation: 0.0,
+        rendered_image: None,
     }];
 
     let config = ProcessingConfig::default();
@@ -265,6 +268,7 @@ fn test_two_column_layout() {
         ],
         images: vec![],
         rotation: 0.0,
+        rendered_image: None,
     }];
 
     let config = ProcessingConfig::default();

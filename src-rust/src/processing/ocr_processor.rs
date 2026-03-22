@@ -5,7 +5,8 @@
 
 use crate::core::errors::CoreResult;
 use crate::core::types::{Bbox, TextItem};
-use crate::engines::ocr::OcrEngine;
+use crate::engines::ocr::{OcrEngine, OcrOptions};
+use crate::processing::ocr_region_detection::detect_ocr_regions;
 use crate::processing::traits::PageData;
 
 /// OCR processor configuration.
@@ -34,30 +35,89 @@ impl Default for OcrProcessorConfig {
 
 /// Processes a page with selective OCR on sparse regions.
 ///
-/// Returns OCR text items extracted from detected sparse regions.
+/// Detects text-sparse regions, sends the pre-rendered page image to the OCR engine,
+/// converts pixel coordinates back to page coordinates, and returns extracted text items.
 ///
-/// # Note
-/// This is a Phase 4 stub. Full implementation requires:
-/// - Page rendering to image via PDFium
-/// - Region extraction and crop
-/// - OCR engine invocation with image data
-/// - Result conversion and deduplication
+/// Requires `page.rendered_image` to be populated (done by PDFium engine when OCR is enabled).
 pub fn process_page_ocr(
-    _page: &PageData,
-    _ocr_engine: &dyn OcrEngine,
-    _config: &OcrProcessorConfig,
+    page: &PageData,
+    ocr_engine: &dyn OcrEngine,
+    config: &OcrProcessorConfig,
 ) -> CoreResult<Vec<TextItem>> {
-    // TODO: Phase 4 implementation
-    // For now, return empty — OCR engine implementations come in Phase 4
+    if !config.enabled {
+        return Ok(Vec::new());
+    }
 
-    // Pseudocode:
-    // 1. For each region, extract pixel rectangle from rendered image
-    // 2. Call ocr_engine.recognize(&image_data, &options)
-    // 3. Convert OcrResult coordinates to page coordinates
-    // 4. Create TextItem with from_ocr=true
-    // 5. Deduplicate against existing native items
+    // Must have a rendered image to process
+    let rendered = match &page.rendered_image {
+        Some(r) => r,
+        None => return Ok(Vec::new()),
+    };
 
-    Ok(Vec::new())
+    // Detect sparse regions
+    let regions = detect_ocr_regions(page, config.text_density_threshold);
+    if regions.is_empty() {
+        return Ok(Vec::new());
+    }
+
+    // OCR the full page image (simpler and more accurate than cropping regions)
+    let options = OcrOptions {
+        language: config.ocr_language.clone(),
+        correct_rotation: true,
+        dpi: config.render_dpi,
+    };
+
+    let ocr_results = ocr_engine.recognize(&rendered.png_data, &options)?;
+    if ocr_results.is_empty() {
+        return Ok(Vec::new());
+    }
+
+    // Convert pixel coordinates → page coordinates
+    let scale_x = page.width / f64::from(rendered.width_px);
+    let scale_y = page.height / f64::from(rendered.height_px);
+
+    let mut ocr_items = Vec::new();
+
+    for result in ocr_results {
+        let text = result.text.trim().to_string();
+        if text.is_empty() {
+            continue;
+        }
+
+        // Convert from pixel space to page-point space
+        let page_x = result.x * scale_x;
+        let page_y = result.y * scale_y;
+        let page_w = result.width * scale_x;
+        let page_h = result.height * scale_y;
+
+        let Ok(bbox) = Bbox::new(page_x, page_y, page_w, page_h) else {
+            continue;
+        };
+
+        // Only keep OCR results that fall inside a detected sparse region
+        let in_sparse_region = regions.iter().any(|r| {
+            let overlap = bbox.overlap_ratio(&r.bbox);
+            overlap > 0.3
+        });
+
+        if !in_sparse_region {
+            continue;
+        }
+
+        ocr_items.push(TextItem {
+            text,
+            bbox,
+            font_name: "OCR".to_string(),
+            font_size: 12.0,
+            confidence: result.confidence,
+            rotation: page.rotation,
+            page_number: page.page_number,
+            from_ocr: true,
+            markup: None,
+        });
+    }
+
+    Ok(ocr_items)
 }
 
 /// Merges OCR results with native PDF text items.

@@ -31,6 +31,12 @@ lopdf = "0.34"
 # High-fidelity PDF extraction with real glyph/page geometry (runtime-loaded)
 pdfium-render = "0.8"
 
+# Image processing (PNG encoding for OCR rendering)
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+# Temp files for OCR engine I/O
+tempfile = "3"
+
 [dev-dependencies]
 # Testing
 tokio = { version = "1", features = ["full"] }

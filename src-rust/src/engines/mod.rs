@@ -11,4 +11,4 @@ pub mod pdf;
 pub mod ocr;
 
 pub use pdf::{LopdfEngine, PdfDocument, PdfEngine, PdfInput, PdfiumEngine};
-pub use ocr::{OcrEngine, OcrOptions, OcrResult};
+pub use ocr::{OcrEngine, OcrOptions, OcrResult, TesseractEngine};
