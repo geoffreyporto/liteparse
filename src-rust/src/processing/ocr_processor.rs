@@ -94,10 +94,14 @@ pub fn process_page_ocr(
             continue;
         };
 
-        // Only keep OCR results that fall inside a detected sparse region
+        // Only keep OCR results whose center falls inside a detected sparse region
+        let center_x = bbox.x + bbox.width / 2.0;
+        let center_y = bbox.y + bbox.height / 2.0;
         let in_sparse_region = regions.iter().any(|r| {
-            let overlap = bbox.overlap_ratio(&r.bbox);
-            overlap > 0.3
+            center_x >= r.bbox.x
+                && center_x <= r.bbox.x2()
+                && center_y >= r.bbox.y
+                && center_y <= r.bbox.y2()
         });
 
         if !in_sparse_region {

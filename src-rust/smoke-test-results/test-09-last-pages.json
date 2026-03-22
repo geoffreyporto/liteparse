@@ -4,8 +4,8 @@ Pages extracted: 3
 Total pages: 8
 Title: None
 Author: Some("Garcia Tello, Omar David [LF-RB]")
-Parse time: 156.17ms
-Total time: 156.62ms
+Parse time: 157.08ms
+Total time: 157.55ms
 Text items: 224
 
 {
@@ -2512,7 +2512,7 @@ Text items: 224
             "width": 133.8367919921875,
             "height": 16.566116333007812
           },
-          "font_name": "Aptos Narrow",
+          "font_name": "Aptos,Bold",
           "font_size": 12.300000190734863,
           "rotation": 0.0,
           "markup": null,
@@ -6721,7 +6721,7 @@ Text items: 224
               "width": 133.8367919921875,
               "height": 16.566116333007812
             },
-            "font_name": "Aptos Narrow",
+            "font_name": "Aptos,Bold",
             "font_size": 12.300000190734863,
             "rotation": 0.0,
             "markup": null,
@@ -7021,7 +7021,7 @@ Text items: 224
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "ArialMT",
+          "font_name": "Arial-BoldMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -7216,7 +7216,7 @@ Text items: 224
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "ArialMT",
+            "font_name": "Arial-BoldMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -7558,7 +7558,7 @@ Text items: 224
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "ArialMT",
+          "font_name": "Arial-BoldMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -8307,7 +8307,7 @@ Text items: 224
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "ArialMT",
+            "font_name": "Arial-BoldMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -9495,10 +9495,10 @@ Text items: 224
     "target_pages": "6-8"
   },
   "stats": {
-    "total_time_ms": 156.616334,
-    "parse_time_ms": 156.17166699999999,
+    "total_time_ms": 157.554583,
+    "parse_time_ms": 157.07575,
     "ocr_time_ms": 0.0,
-    "projection_time_ms": 0.425333,
+    "projection_time_ms": 0.457709,
     "text_items_count": 224,
     "images_processed": 0,
     "ocr_results_count": 0,

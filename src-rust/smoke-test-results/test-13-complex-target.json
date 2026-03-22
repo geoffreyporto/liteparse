@@ -4,8 +4,8 @@ Pages extracted: 5
 Total pages: 8
 Title: None
 Author: Some("Garcia Tello, Omar David [LF-RB]")
-Parse time: 160.99ms
-Total time: 162.42ms
+Parse time: 157.93ms
+Total time: 159.31ms
 Text items: 653
 
 {
@@ -5147,7 +5147,7 @@ Text items: 653
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "ArialMT",
+          "font_name": "Arial-BoldMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -7416,7 +7416,7 @@ Text items: 653
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "ArialMT",
+            "font_name": "Arial-BoldMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -27022,7 +27022,7 @@ Text items: 653
             "width": 200.93903732299805,
             "height": 10.35552978515625
           },
-          "font_name": "Arial-BoldMT",
+          "font_name": "ArialMT",
           "font_size": 11.039999961853027,
           "rotation": 0.0,
           "markup": null,
@@ -27217,7 +27217,7 @@ Text items: 653
               "width": 200.93903732299805,
               "height": 10.35552978515625
             },
-            "font_name": "Arial-BoldMT",
+            "font_name": "ArialMT",
             "font_size": 11.039999961853027,
             "rotation": 0.0,
             "markup": null,
@@ -27547,10 +27547,10 @@ Text items: 653
     "target_pages": "1-2,4,6-7"
   },
   "stats": {
-    "total_time_ms": 162.420583,
-    "parse_time_ms": 160.98808300000002,
+    "total_time_ms": 159.305375,
+    "parse_time_ms": 157.929166,
     "ocr_time_ms": 0.0,
-    "projection_time_ms": 1.381084,
+    "projection_time_ms": 1.331458,
     "text_items_count": 653,
     "images_processed": 0,
     "ocr_results_count": 0,

@@ -4,8 +4,8 @@ Pages extracted: 1
 Total pages: 8
 Title: None
 Author: Some("Garcia Tello, Omar David [LF-RB]")
-Parse time: 178.85ms
-Total time: 179.20ms
+Parse time: 173.02ms
+Total time: 173.39ms
 Text items: 121
 
 {
@@ -5135,10 +5135,10 @@ Text items: 121
     "target_pages": null
   },
   "stats": {
-    "total_time_ms": 179.196375,
-    "parse_time_ms": 178.851125,
+    "total_time_ms": 173.38983299999998,
+    "parse_time_ms": 173.017125,
     "ocr_time_ms": 0.0,
-    "projection_time_ms": 0.323666,
+    "projection_time_ms": 0.336125,
     "text_items_count": 121,
     "images_processed": 0,
     "ocr_results_count": 0,
