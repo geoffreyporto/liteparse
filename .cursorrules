@@ -1,0 +1,104 @@
+# Cursor Rules - LiteParse Rust Module
+
+## Project Context
+LiteParse is an open-source PDF parsing library (TypeScript). We're building a Rust processing module for high-performance text extraction with spatial layout.
+
+**Official AGENTS.md**: `./AGENTS.md` (READ FIRST)  
+**Rust Extension**: `./AGENTS-RUST.md`
+
+## Architecture Principles
+
+### Clean Architecture Layers
+### Presentation → Application → Domain → Infrastructure
+### SOLID
+- **S**: One responsibility per module
+- **O**: Traits for extensibility (PdfEngine, OcrEngine)
+- **I**: Minimal, specific traits
+- **D**: Depend on abstractions
+
+### KISS + DRY
+- Clear code over clever code
+- Shared utilities in `src/utils/`
+
+## Rust Code Standards (Enterprise)
+
+### Naming Conventions
+
+```rust
+pub struct TextItem;           // PascalCase
+pub fn process_page();         // snake_case
+pub const MAX_ITEMS: usize;    // SCREAMING_SNAKE_CASE
+pub mod grid_projection;       // snake_case
+```
+
+### Error Handling
+
+```rust
+#[derive(Debug, thiserror::Error)]
+pub enum ProcessingError {
+    #[error("Invalid bbox: {0}")]
+    InvalidBbox(String),
+}
+
+pub fn process() -> Result<T, ProcessingError>;
+// NO unwrap() in production code
+```
+
+### Testing
+
+```rust
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn test_feature() {
+        // Arrange
+        // Act
+        // Assert
+    }
+}
+```
+
+### Documentation
+
+```rust
+/// Public API docs in ENGLISH
+/// # Example
+/// ```rust
+/// let x = function();
+/// ```
+// Internal comments in ESPAÑOL
+```
+
+## Workflow
+
+### Before Coding
+
+1. Read `AGENTS-RUST.md`
+2. Check TypeScript reference
+3. Design Rust structure
+
+### After Coding
+
+1. `cargo test --all`
+2. `cargo clippy -- -D warnings`
+3. `cargo fmt`
+4. Update docs
+
+## Key Files
+
+- `AGENTS-RUST.md` - Full context
+- `src/core/types.ts` - Type reference
+- `src/processing/gridProjection.ts` - Main algorithm
+
+## Developer Context
+
+- Rust experience: Beginner-Intermediate
+- Language: Spanish comments, English API
+- First open source contribution
+
+## Cursor-Specific Instructions
+
+- Use `@AGENTS-RUST.md` for context
+- Use `@types.ts` for type reference
+- Generate tests with every function
+- Explain Rust patterns clearly

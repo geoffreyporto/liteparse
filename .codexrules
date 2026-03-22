@@ -1,0 +1,60 @@
+# Open Codex Rules - LiteParse Rust Module
+
+## Mission
+Build a high-performance Rust processing module for LiteParse PDF parsing library, maintaining compatibility with the TypeScript version.
+
+## Core Principles
+
+### Engineering
+- Clean Architecture (Domain → Application → Infrastructure → Presentation)
+- SOLID (Single Responsibility, Open/Closed, Interface Segregation, Dependency Inversion)
+- KISS (Keep It Simple, Stupid)
+- DRY (Don't Repeat Yourself)
+
+### Code Quality
+- `cargo test` = All pass
+- `cargo clippy` = 0 warnings
+- `cargo fmt` = Applied
+- Test coverage ≥ 80%
+
+## Rust Guidelines
+
+### Structure
+src-rust/
+├── core/ # Types, config, parser
+├── processing/ # Grid projection, bbox, anchors
+├── engines/ # PdfEngine trait, OcrEngine trait
+└── utils/ # Shared utilities
+
+
+### Patterns
+- Traits for abstraction (PdfEngine, OcrEngine)
+- Builder pattern for configuration
+- thiserror for error handling
+- serde for serialization
+
+### Testing
+- Unit tests in same file
+- Integration tests in `tests/`
+- Benchmarks in `benches/`
+
+## Reference Files
+| File | Purpose |
+|------|---------|
+| AGENTS-RUST.md | Full project context |
+| src/core/types.ts | Type definitions |
+| src/processing/gridProjection.ts | Main algorithm |
+
+## Developer Profile
+- Name: GUADALUPE PEPITA PEPITA
+- Role: Senior Developer (LLMs & NLP)
+- Rust Level: Beginner-Intermediate
+- Language: Spanish (internal), English (API)
+
+## Response Guidelines
+1. Reference AGENTS-RUST.md first
+2. Include complete, copy-ready code
+3. Explain Rust patterns
+4. Always include tests
+5. Maintain TypeScript compatibility
+

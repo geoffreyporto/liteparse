@@ -1,0 +1,5147 @@
+=== Parsing Results ===
+Engine: pdfium
+Pages extracted: 1
+Total pages: 8
+Title: None
+Author: Some("Garcia Tello, Omar David [LF-RB]")
+Parse time: 157.01ms
+Total time: 157.37ms
+Text items: 121
+
+{
+  "metadata": {
+    "title": null,
+    "author": "Garcia Tello, Omar David [LF-RB]",
+    "page_count": 8,
+    "pdf_version": null,
+    "creation_date": null,
+    "modification_date": null,
+    "extra": {}
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "width": 540.0,
+      "height": 780.0,
+      "text_items": [
+        {
+          "text": "BSSB Bank",
+          "bbox": {
+            "x": 15.62399959564209,
+            "y": 23.2330322265625,
+            "width": 138.10103702545166,
+            "height": 34.16845703125
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 27.983999252319336,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "GUADALUPE PEPITA PEPITA",
+          "bbox": {
+            "x": 337.25,
+            "y": 88.2734375,
+            "width": 138.11215209960938,
+            "height": 13.4798583984375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 11.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Estado de Cuenta",
+          "bbox": {
+            "x": 23.92799949645996,
+            "y": 101.53643798828125,
+            "width": 112.67098426818848,
+            "height": 17.142822265625
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 14.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "PARQUE LIRA S/N",
+          "bbox": {
+            "x": 337.25,
+            "y": 101.47344970703125,
+            "width": 88.5849609375,
+            "height": 13.4798583984375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 11.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "SAN MIGUEL CHAPULTEPEC",
+          "bbox": {
+            "x": 337.25,
+            "y": 114.67340087890625,
+            "width": 140.84832763671875,
+            "height": 13.4798583984375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 11.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Tarjeta de Crédito BSSB",
+          "bbox": {
+            "x": 23.92799949645996,
+            "y": 118.45648193359375,
+            "width": 149.37156105041504,
+            "height": 17.142822265625
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 14.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "11850 CDMX, CDMX C.R.00001",
+          "bbox": {
+            "x": 337.25,
+            "y": 127.8734130859375,
+            "width": 152.49551391601562,
+            "height": 13.4798583984375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 11.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Resumen M.N.",
+          "bbox": {
+            "x": 21.1200008392334,
+            "y": 161.156494140625,
+            "width": 93.33791542053223,
+            "height": 17.142822265625
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 14.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Fecha de Corte",
+          "bbox": {
+            "x": 298.20001220703125,
+            "y": 165.18646240234375,
+            "width": 96.21612548828125,
+            "height": 17.142822265625
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 14.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "04 de ago 2025",
+          "bbox": {
+            "x": 405.66217041015625,
+            "y": 165.18646240234375,
+            "width": 92.29510498046875,
+            "height": 17.142822265625
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 14.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Periodo",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 183.386474609375,
+            "width": 28.028545379638672,
+            "height": 11.01824951171875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.02400016784668,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "5-jul-2025 al 04-ago-2025",
+          "bbox": {
+            "x": 163.9199981689453,
+            "y": 183.386474609375,
+            "width": 99.49885559082031,
+            "height": 11.01824951171875
+          },
+          "font_name": "Aptos",
+          "font_size": 9.02400016784668,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Número de días en el periodo:",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 194.22900390625,
+            "width": 108.10798263549805,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "31 días",
+          "bbox": {
+            "x": 163.9199981689453,
+            "y": 194.22900390625,
+            "width": 26.451004028320312,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Número de sucursal",
+          "bbox": {
+            "x": 295.8699951171875,
+            "y": 192.18902587890625,
+            "width": 73.6829833984375,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "910",
+          "bbox": {
+            "x": 414.5299987792969,
+            "y": 192.18902587890625,
+            "width": 14.066986083984375,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Fecha límite de pago",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 205.02899169921875,
+            "width": 79.33991622924805,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.779999997880724,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "lunes, 25-ago-2025",
+          "bbox": {
+            "x": 163.9199981689453,
+            "y": 205.02899169921875,
+            "width": 71.18699645996094,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Número de Tarjeta",
+          "bbox": {
+            "x": 295.8699951171875,
+            "y": 202.989013671875,
+            "width": 67.34701538085938,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "4567 8901 2345 6789",
+          "bbox": {
+            "x": 414.5299987792969,
+            "y": 202.989013671875,
+            "width": 81.00900268554688,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Pago para no generar intereses",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 215.82904052734375,
+            "width": 115.69591903686523,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.853333331920483,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$32,446.69",
+          "bbox": {
+            "x": 163.9199981689453,
+            "y": 215.82904052734375,
+            "width": 41.89500427246094,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "CLABE Interbancaria",
+          "bbox": {
+            "x": 295.8699951171875,
+            "y": 213.78900146484375,
+            "width": 75.6090087890625,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "9876543210123",
+          "bbox": {
+            "x": 414.5299987792969,
+            "y": 213.78900146484375,
+            "width": 61.191009521484375,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Pago mínimo + compras y cargos",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 226.6290283203125,
+            "width": 119.18699264526367,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$3,145.39",
+          "bbox": {
+            "x": 163.9199981689453,
+            "y": 226.6290283203125,
+            "width": 37.214996337890625,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Número de cliente",
+          "bbox": {
+            "x": 295.8699951171875,
+            "y": 224.5889892578125,
+            "width": 67.031982421875,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "99887766",
+          "bbox": {
+            "x": 414.5299987792969,
+            "y": 224.5889892578125,
+            "width": 37.467010498046875,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "diferidos a meses:",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 237.42901611328125,
+            "width": 70.57991409301758,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.767058821285472,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "RFC",
+          "bbox": {
+            "x": 295.8699951171875,
+            "y": 235.3890380859375,
+            "width": 15.7349853515625,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "PEPG780620225",
+          "bbox": {
+            "x": 414.5299987792969,
+            "y": 235.3890380859375,
+            "width": 63.126007080078125,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Pago mínimo:",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 248.22900390625,
+            "width": 53.7799186706543,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.669999996821085,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$2,160.00",
+          "bbox": {
+            "x": 163.9199981689453,
+            "y": 248.22900390625,
+            "width": 37.214996337890625,
+            "height": 10.989013671875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Cuanto pagarías por tus compras regulares",
+          "bbox": {
+            "x": 27.143999099731445,
+            "y": 273.8504333496094,
+            "width": 157.00509452819824,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Si pagas mensualmente",
+          "bbox": {
+            "x": 109.61000061035156,
+            "y": 291.0190124511719,
+            "width": 86.68798828125,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "... terminarías de pagar en",
+          "bbox": {
+            "x": 297.5,
+            "y": 291.0190124511719,
+            "width": 93.0419921875,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "... y pagarías de intereses",
+          "bbox": {
+            "x": 416.1600036621094,
+            "y": 291.0190124511719,
+            "width": 90.80999755859375,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "El pago mínimo",
+          "bbox": {
+            "x": 66.43199920654297,
+            "y": 301.8190002441406,
+            "width": 55.57500457763672,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$2,160.00",
+          "bbox": {
+            "x": 207.91000366210938,
+            "y": 301.8190002441406,
+            "width": 37.214996337890625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "11 meses",
+          "bbox": {
+            "x": 326.17999267578125,
+            "y": 301.8190002441406,
+            "width": 35.71197509765625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$7,005.04",
+          "bbox": {
+            "x": 443.0400085449219,
+            "y": 301.8190002441406,
+            "width": 37.214996337890625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "2 veces el pago mínimo",
+          "bbox": {
+            "x": 51.79199981689453,
+            "y": 312.6190185546875,
+            "width": 84.84300994873047,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$4,320.00",
+          "bbox": {
+            "x": 207.91000366210938,
+            "y": 312.6190185546875,
+            "width": 37.214996337890625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "5 meses",
+          "bbox": {
+            "x": 328.5799865722656,
+            "y": 312.6190185546875,
+            "width": 30.915008544921875,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$2,803.02",
+          "bbox": {
+            "x": 443.0400085449219,
+            "y": 312.6190185546875,
+            "width": 37.214996337890625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "5 veces el pago mínimo",
+          "bbox": {
+            "x": 51.79199981689453,
+            "y": 323.4490051269531,
+            "width": 84.84300994873047,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$10,800.00",
+          "bbox": {
+            "x": 205.6300048828125,
+            "y": 323.4490051269531,
+            "width": 41.89500427246094,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "2 meses",
+          "bbox": {
+            "x": 328.5799865722656,
+            "y": 323.4490051269531,
+            "width": 30.915008544921875,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$805.31",
+          "bbox": {
+            "x": 446.5199890136719,
+            "y": 323.4490051269531,
+            "width": 30.266998291015625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "El pago para no generar intereses",
+          "bbox": {
+            "x": 34.27199935913086,
+            "y": 334.2490234375,
+            "width": 119.73599624633789,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$32,446.69",
+          "bbox": {
+            "x": 205.6300048828125,
+            "y": 334.2490234375,
+            "width": 41.89500427246094,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Este periodo",
+          "bbox": {
+            "x": 321.260009765625,
+            "y": 334.2490234375,
+            "width": 45.6300048828125,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$0.00",
+          "bbox": {
+            "x": 451.20001220703125,
+            "y": 334.2490234375,
+            "width": 20.907012939453125,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Esta tabla te ayuda a entender el impacto de tus pagos en el costo y la duración de tu deuda, asumiendo que no realizarás más",
+          "bbox": {
+            "x": 20.639999389648438,
+            "y": 345.04901123046875,
+            "width": 495.5139923095703,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "disposiciones de efectivo, que harás los pagos de tu tarjeta a tiempo y que la tasa de interés de la tarjeta no cambia. Los c",
+          "bbox": {
+            "x": 20.639999389648438,
+            "y": 355.8489990234375,
+            "width": 474.75401306152344,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "consideran el saldo pendiente de compras o cargos diferidos a meses ni las comisiones que se pudieran generar por anualidad,",
+          "bbox": {
+            "x": 20.639999389648438,
+            "y": 366.6490173339844,
+            "width": 457.36219787597656,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "administración o por el uso que se haga de la tarjeta",
+          "bbox": {
+            "x": 20.639999389648438,
+            "y": 377.4490051269531,
+            "width": 186.51602172851562,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "INDICADORES DEL COSTO ANUAL DE LA TARJETA",
+          "bbox": {
+            "x": 25.70400047302246,
+            "y": 396.4704284667969,
+            "width": 178.4719638824463,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "RESUMEN DE CARGOS Y ABONOS DEL PERIODO",
+          "bbox": {
+            "x": 290.1099853515625,
+            "y": 396.4704284667969,
+            "width": 174.90219116210938,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Monto de intereses pagados",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 415.14044189453125,
+            "width": 90.90826034545898,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$9.81",
+          "bbox": {
+            "x": 186.97999572753906,
+            "y": 415.14044189453125,
+            "width": 20.164321899414062,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Adeudo del periodo anterior",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 415.0790100097656,
+            "width": 100.52999877929688,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "= $67,796.35",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 415.0790100097656,
+            "width": 48.365997314453125,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "en los últimos 12 meses:",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 424.7404479980469,
+            "width": 82.81991958618164,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 7.897142818995884,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Cargos regulares (no a meses)",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 425.8789978027344,
+            "width": 109.7459716796875,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "+ $31,461.30",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 425.8789978027344,
+            "width": 48.365997314453125,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Monto de comisiones totales pagadas",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 434.3404541015625,
+            "width": 122.11954879760742,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$ 1,272.50",
+          "bbox": {
+            "x": 186.97999572753906,
+            "y": 434.3404541015625,
+            "width": 34.68455505371094,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Cargos compras a meses (capital)",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 436.67901611328125,
+            "width": 128.06591796875,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.863448274546656,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "+ $985.39",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 436.67901611328125,
+            "width": 36.738006591796875,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "en los últimos 12 meses:",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 443.9404296875,
+            "width": 80.19900131225586,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Monto de Intereses",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 447.47900390625,
+            "width": 74.27590942382812,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.767058821285472,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "+ $0.00",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 447.47900390625,
+            "width": 27.37799072265625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Monto de anualidad o comisiones por",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 453.5404357910156,
+            "width": 120.01308822631836,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$ 1,230.00",
+          "bbox": {
+            "x": 186.97999572753906,
+            "y": 453.5404357910156,
+            "width": 34.68455505371094,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "administración pagadas en los último 12 meses:",
+          "bbox": {
+            "x": 19.200000762939453,
+            "y": 463.14044189453125,
+            "width": 154.40818405151367,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Monto de comisiones",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 458.2790222167969,
+            "width": 77.91299438476562,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "+ $0.00",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 458.2790222167969,
+            "width": 27.37799072265625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "IVA de Intereses y comisiones",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 469.0790100097656,
+            "width": 108.251953125,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "+ $0.00",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 469.0790100097656,
+            "width": 27.37799072265625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "TASA DE INTERES ANUAL",
+          "bbox": {
+            "x": 140.75999450683594,
+            "y": 481.80792236328125,
+            "width": 90.703857421875,
+            "height": 9.84613037109375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.064000129699707,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Pagos y abonos",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 479.8789978027344,
+            "width": 56.447998046875,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "-",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 479.8789978027344,
+            "width": 3.1409912109375,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$67,796.35",
+          "bbox": {
+            "x": 475.5400085449219,
+            "y": 479.8789978027344,
+            "width": 41.895050048828125,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "CAT",
+          "bbox": {
+            "x": 25.70400047302246,
+            "y": 486.60791015625,
+            "width": 14.740991592407227,
+            "height": 9.84613037109375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.064000129699707,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "ORDINARIA FIJA",
+          "bbox": {
+            "x": 163.44000244140625,
+            "y": 491.46044921875,
+            "width": 58.5714111328125,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "PAGO PARA NO GENERAR INTERESES",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 490.67901611328125,
+            "width": 147.0419921875,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display,Bold",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "= $32,446.69",
+          "bbox": {
+            "x": 432.82000732421875,
+            "y": 490.67901611328125,
+            "width": 51.246002197265625,
+            "height": 10.988983154296875
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.669999996821085,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "28.86%",
+          "bbox": {
+            "x": 27.576000213623047,
+            "y": 502.8164367675781,
+            "width": 45.7703971862793,
+            "height": 17.142852783203125
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 14.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "sin IVA",
+          "bbox": {
+            "x": 79.2959976196289,
+            "y": 502.8164367675781,
+            "width": 42.90624237060547,
+            "height": 17.142852783203125
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 14.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "27.36%",
+          "bbox": {
+            "x": 163.49000549316406,
+            "y": 502.8164367675781,
+            "width": 45.557037353515625,
+            "height": 17.142852783203125
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 14.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Compara tu tarjeta",
+          "bbox": {
+            "x": 24.983999252319336,
+            "y": 533.2404327392578,
+            "width": 68.81435585021973,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "https://tarjetas.condusef.gob.mx/Index.php",
+          "bbox": {
+            "x": 20.639999389648438,
+            "y": 547.6089935302734,
+            "width": 158.29200744628906,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "https://comparador.banxico.org.mx/",
+          "bbox": {
+            "x": 320.7099914550781,
+            "y": 547.6089935302734,
+            "width": 131.99395751953125,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "MENSAJES IMPORTANTES",
+          "bbox": {
+            "x": 25.70400047302246,
+            "y": 570.5904388427734,
+            "width": 93.80268287658691,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "NIVEL DE USO DE TU TARJETA",
+          "bbox": {
+            "x": 290.1099853515625,
+            "y": 570.3204345703125,
+            "width": 106.875732421875,
+            "height": 9.81683349609375
+          },
+          "font_name": "Aptos,Bold",
+          "font_size": 8.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Saldo cargos regulares:",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 588.9290008544922,
+            "width": 84.4019775390625,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$32,446.69",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 588.9290008544922,
+            "width": 45.134979248046875,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Saldo cargos a meses:",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 599.7289886474609,
+            "width": 81.24298095703125,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$19,941.16",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 599.7289886474609,
+            "width": 45.134979248046875,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Saldo deudor total:",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 610.5289916992188,
+            "width": 75.9559326171875,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 8.583157890721372,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$ 52,387.85",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 610.5289916992188,
+            "width": 43.686004638671875,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Límite de crédito:",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 621.3289947509766,
+            "width": 62.990997314453125,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$ 100,000.00",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 621.3289947509766,
+            "width": 48.365997314453125,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Crédito disponible:",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 632.1289978027344,
+            "width": 68.77801513671875,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$ 47,612.15",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 632.1289978027344,
+            "width": 43.686004638671875,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Crédito disponible para disposiciones",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 642.9290008544922,
+            "width": 136.07098388671875,
+            "height": 10.989006042480469
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$ 47,612.15",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 642.9290008544922,
+            "width": 43.686004638671875,
+            "height": 10.989006042480469
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "de efectivo:",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 653.72900390625,
+            "width": 42.03900146484375,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Crédito disponible para transferencia",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 664.5290069580078,
+            "width": 134.15399169921875,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "$0.00",
+          "bbox": {
+            "x": 435.70001220703125,
+            "y": 664.5290069580078,
+            "width": 20.907012939453125,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "de saldo de otras tarjetas:",
+          "bbox": {
+            "x": 283.6300048828125,
+            "y": 675.3329925537109,
+            "width": 93.7080078125,
+            "height": 10.989006042480469
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "L 620 P220 B528851 040825 06 1 DE 10 P.M. 6.65% D.C. 31 T.I. 100220.L6-PRDX220B528851.OD.0804.01.DFOR.11",
+          "bbox": {
+            "x": 19.488000869750977,
+            "y": 707.6940002441406,
+            "width": 299.0260066986084,
+            "height": 7.3260040283203125
+          },
+          "font_name": "Aptos",
+          "font_size": 6.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": ".29% P220",
+          "bbox": {
+            "x": 320.3379821777344,
+            "y": 707.6940002441406,
+            "width": 27.654022216796875,
+            "height": 7.3260040283203125
+          },
+          "font_name": "Aptos",
+          "font_size": 6.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Notas:",
+          "bbox": {
+            "x": 17.856000900268555,
+            "y": 724.150463104248,
+            "width": 24.274560928344727,
+            "height": 11.018306732177734
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.02400016784668,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Todos los importes están expresados en moneda nacional y redondeados a dos decimales.",
+          "bbox": {
+            "x": 17.856000900268555,
+            "y": 734.9970016479492,
+            "width": 328.4370594024658,
+            "height": 10.988998413085938
+          },
+          "font_name": "Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "1",
+          "bbox": {
+            "x": 490.9200134277344,
+            "y": 738.2610015869141,
+            "width": 4.805999755859375,
+            "height": 10.98900032043457
+          },
+          "font_name": "Aptos",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "de 8",
+          "bbox": {
+            "x": 501.82000732421875,
+            "y": 735.6734390258789,
+            "width": 20.04864501953125,
+            "height": 13.479841232299805
+          },
+          "font_name": "Aptos",
+          "font_size": 11.039999961853027,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "Ver notas en la sección “NOTAS ACLARATORIAS” en este estado de cuenta.",
+          "bbox": {
+            "x": 17.847000122070312,
+            "y": 745.7969970703125,
+            "width": 276.0029754638672,
+            "height": 10.989002227783203
+          },
+          "font_name": "BCDIEE+Aptos Display",
+          "font_size": 9.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": "L 620 P220 B528851 040825 06 1 DE 10 P.M. 6.65% D.C. 31 T.I. 100220.L6-PRDX220B528851.OD.0804.01.DFOR.11",
+          "bbox": {
+            "x": 19.488000869750977,
+            "y": 766.2300004959106,
+            "width": 299.0260066986084,
+            "height": 7.325999736785889
+          },
+          "font_name": "Aptos",
+          "font_size": 6.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        },
+        {
+          "text": ".29% P220",
+          "bbox": {
+            "x": 320.3379821777344,
+            "y": 766.2300004959106,
+            "width": 27.654022216796875,
+            "height": 7.325999736785889
+          },
+          "font_name": "Aptos",
+          "font_size": 6.0,
+          "rotation": 0.0,
+          "markup": null,
+          "page_number": 1,
+          "from_ocr": false,
+          "confidence": 1.0
+        }
+      ],
+      "projected_boxes": [
+        {
+          "base": {
+            "text": "BSSB Bank",
+            "bbox": {
+              "x": 15.62399959564209,
+              "y": 23.2330322265625,
+              "width": 138.10103702545166,
+              "height": 34.16845703125
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 27.983999252319336,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "GUADALUPE PEPITA PEPITA",
+            "bbox": {
+              "x": 337.25,
+              "y": 88.2734375,
+              "width": 138.11215209960938,
+              "height": 13.4798583984375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 11.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Estado de Cuenta",
+            "bbox": {
+              "x": 23.92799949645996,
+              "y": 101.53643798828125,
+              "width": 112.67098426818848,
+              "height": 17.142822265625
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 14.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "PARQUE LIRA S/N",
+            "bbox": {
+              "x": 337.25,
+              "y": 101.47344970703125,
+              "width": 88.5849609375,
+              "height": 13.4798583984375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 11.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "SAN MIGUEL CHAPULTEPEC",
+            "bbox": {
+              "x": 337.25,
+              "y": 114.67340087890625,
+              "width": 140.84832763671875,
+              "height": 13.4798583984375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 11.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Tarjeta de Crédito BSSB",
+            "bbox": {
+              "x": 23.92799949645996,
+              "y": 118.45648193359375,
+              "width": 149.37156105041504,
+              "height": 17.142822265625
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 14.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "11850 CDMX, CDMX C.R.00001",
+            "bbox": {
+              "x": 337.25,
+              "y": 127.8734130859375,
+              "width": 152.49551391601562,
+              "height": 13.4798583984375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 11.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Resumen M.N.",
+            "bbox": {
+              "x": 21.1200008392334,
+              "y": 161.156494140625,
+              "width": 93.33791542053223,
+              "height": 17.142822265625
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 14.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Fecha de Corte",
+            "bbox": {
+              "x": 298.20001220703125,
+              "y": 165.18646240234375,
+              "width": 96.21612548828125,
+              "height": 17.142822265625
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 14.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "04 de ago 2025",
+            "bbox": {
+              "x": 405.66217041015625,
+              "y": 165.18646240234375,
+              "width": 92.29510498046875,
+              "height": 17.142822265625
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 14.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Periodo",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 183.386474609375,
+              "width": 28.028545379638672,
+              "height": 11.01824951171875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.02400016784668,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "5-jul-2025 al 04-ago-2025",
+            "bbox": {
+              "x": 163.9199981689453,
+              "y": 183.386474609375,
+              "width": 99.49885559082031,
+              "height": 11.01824951171875
+            },
+            "font_name": "Aptos",
+            "font_size": 9.02400016784668,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Número de días en el periodo:",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 194.22900390625,
+              "width": 108.10798263549805,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "31 días",
+            "bbox": {
+              "x": 163.9199981689453,
+              "y": 194.22900390625,
+              "width": 26.451004028320312,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Número de sucursal",
+            "bbox": {
+              "x": 295.8699951171875,
+              "y": 192.18902587890625,
+              "width": 73.6829833984375,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "910",
+            "bbox": {
+              "x": 414.5299987792969,
+              "y": 192.18902587890625,
+              "width": 14.066986083984375,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Fecha límite de pago",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 205.02899169921875,
+              "width": 79.33991622924805,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.779999997880724,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "lunes, 25-ago-2025",
+            "bbox": {
+              "x": 163.9199981689453,
+              "y": 205.02899169921875,
+              "width": 71.18699645996094,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Número de Tarjeta",
+            "bbox": {
+              "x": 295.8699951171875,
+              "y": 202.989013671875,
+              "width": 67.34701538085938,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "4567 8901 2345 6789",
+            "bbox": {
+              "x": 414.5299987792969,
+              "y": 202.989013671875,
+              "width": 81.00900268554688,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Pago para no generar intereses",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 215.82904052734375,
+              "width": 115.69591903686523,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.853333331920483,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$32,446.69",
+            "bbox": {
+              "x": 163.9199981689453,
+              "y": 215.82904052734375,
+              "width": 41.89500427246094,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "CLABE Interbancaria",
+            "bbox": {
+              "x": 295.8699951171875,
+              "y": 213.78900146484375,
+              "width": 75.6090087890625,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "9876543210123",
+            "bbox": {
+              "x": 414.5299987792969,
+              "y": 213.78900146484375,
+              "width": 61.191009521484375,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Pago mínimo + compras y cargos",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 226.6290283203125,
+              "width": 119.18699264526367,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$3,145.39",
+            "bbox": {
+              "x": 163.9199981689453,
+              "y": 226.6290283203125,
+              "width": 37.214996337890625,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Número de cliente",
+            "bbox": {
+              "x": 295.8699951171875,
+              "y": 224.5889892578125,
+              "width": 67.031982421875,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "99887766",
+            "bbox": {
+              "x": 414.5299987792969,
+              "y": 224.5889892578125,
+              "width": 37.467010498046875,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "diferidos a meses:",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 237.42901611328125,
+              "width": 70.57991409301758,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.767058821285472,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "RFC",
+            "bbox": {
+              "x": 295.8699951171875,
+              "y": 235.3890380859375,
+              "width": 15.7349853515625,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "PEPG780620225",
+            "bbox": {
+              "x": 414.5299987792969,
+              "y": 235.3890380859375,
+              "width": 63.126007080078125,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Pago mínimo:",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 248.22900390625,
+              "width": 53.7799186706543,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.669999996821085,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$2,160.00",
+            "bbox": {
+              "x": 163.9199981689453,
+              "y": 248.22900390625,
+              "width": 37.214996337890625,
+              "height": 10.989013671875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Cuanto pagarías por tus compras regulares",
+            "bbox": {
+              "x": 27.143999099731445,
+              "y": 273.8504333496094,
+              "width": 157.00509452819824,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Si pagas mensualmente",
+            "bbox": {
+              "x": 109.61000061035156,
+              "y": 291.0190124511719,
+              "width": 86.68798828125,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "... terminarías de pagar en",
+            "bbox": {
+              "x": 297.5,
+              "y": 291.0190124511719,
+              "width": 93.0419921875,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "... y pagarías de intereses",
+            "bbox": {
+              "x": 416.1600036621094,
+              "y": 291.0190124511719,
+              "width": 90.80999755859375,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "El pago mínimo",
+            "bbox": {
+              "x": 66.43199920654297,
+              "y": 301.8190002441406,
+              "width": 55.57500457763672,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$2,160.00",
+            "bbox": {
+              "x": 207.91000366210938,
+              "y": 301.8190002441406,
+              "width": 37.214996337890625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "11 meses",
+            "bbox": {
+              "x": 326.17999267578125,
+              "y": 301.8190002441406,
+              "width": 35.71197509765625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$7,005.04",
+            "bbox": {
+              "x": 443.0400085449219,
+              "y": 301.8190002441406,
+              "width": 37.214996337890625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "2 veces el pago mínimo",
+            "bbox": {
+              "x": 51.79199981689453,
+              "y": 312.6190185546875,
+              "width": 84.84300994873047,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$4,320.00",
+            "bbox": {
+              "x": 207.91000366210938,
+              "y": 312.6190185546875,
+              "width": 37.214996337890625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "5 meses",
+            "bbox": {
+              "x": 328.5799865722656,
+              "y": 312.6190185546875,
+              "width": 30.915008544921875,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$2,803.02",
+            "bbox": {
+              "x": 443.0400085449219,
+              "y": 312.6190185546875,
+              "width": 37.214996337890625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "5 veces el pago mínimo",
+            "bbox": {
+              "x": 51.79199981689453,
+              "y": 323.4490051269531,
+              "width": 84.84300994873047,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$10,800.00",
+            "bbox": {
+              "x": 205.6300048828125,
+              "y": 323.4490051269531,
+              "width": 41.89500427246094,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "2 meses",
+            "bbox": {
+              "x": 328.5799865722656,
+              "y": 323.4490051269531,
+              "width": 30.915008544921875,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$805.31",
+            "bbox": {
+              "x": 446.5199890136719,
+              "y": 323.4490051269531,
+              "width": 30.266998291015625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "El pago para no generar intereses",
+            "bbox": {
+              "x": 34.27199935913086,
+              "y": 334.2490234375,
+              "width": 119.73599624633789,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$32,446.69",
+            "bbox": {
+              "x": 205.6300048828125,
+              "y": 334.2490234375,
+              "width": 41.89500427246094,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Este periodo",
+            "bbox": {
+              "x": 321.260009765625,
+              "y": 334.2490234375,
+              "width": 45.6300048828125,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$0.00",
+            "bbox": {
+              "x": 451.20001220703125,
+              "y": 334.2490234375,
+              "width": 20.907012939453125,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Esta tabla te ayuda a entender el impacto de tus pagos en el costo y la duración de tu deuda, asumiendo que no realizarás más",
+            "bbox": {
+              "x": 20.639999389648438,
+              "y": 345.04901123046875,
+              "width": 495.5139923095703,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "disposiciones de efectivo, que harás los pagos de tu tarjeta a tiempo y que la tasa de interés de la tarjeta no cambia. Los c",
+            "bbox": {
+              "x": 20.639999389648438,
+              "y": 355.8489990234375,
+              "width": 474.75401306152344,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "consideran el saldo pendiente de compras o cargos diferidos a meses ni las comisiones que se pudieran generar por anualidad,",
+            "bbox": {
+              "x": 20.639999389648438,
+              "y": 366.6490173339844,
+              "width": 457.36219787597656,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "administración o por el uso que se haga de la tarjeta",
+            "bbox": {
+              "x": 20.639999389648438,
+              "y": 377.4490051269531,
+              "width": 186.51602172851562,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "INDICADORES DEL COSTO ANUAL DE LA TARJETA",
+            "bbox": {
+              "x": 25.70400047302246,
+              "y": 396.4704284667969,
+              "width": 178.4719638824463,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "RESUMEN DE CARGOS Y ABONOS DEL PERIODO",
+            "bbox": {
+              "x": 290.1099853515625,
+              "y": 396.4704284667969,
+              "width": 174.90219116210938,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Monto de intereses pagados",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 415.14044189453125,
+              "width": 90.90826034545898,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$9.81",
+            "bbox": {
+              "x": 186.97999572753906,
+              "y": 415.14044189453125,
+              "width": 20.164321899414062,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Adeudo del periodo anterior",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 415.0790100097656,
+              "width": 100.52999877929688,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "= $67,796.35",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 415.0790100097656,
+              "width": 48.365997314453125,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "en los últimos 12 meses:",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 424.7404479980469,
+              "width": 82.81991958618164,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 7.897142818995884,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Cargos regulares (no a meses)",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 425.8789978027344,
+              "width": 109.7459716796875,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "+ $31,461.30",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 425.8789978027344,
+              "width": 48.365997314453125,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Monto de comisiones totales pagadas",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 434.3404541015625,
+              "width": 122.11954879760742,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$ 1,272.50",
+            "bbox": {
+              "x": 186.97999572753906,
+              "y": 434.3404541015625,
+              "width": 34.68455505371094,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Cargos compras a meses (capital)",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 436.67901611328125,
+              "width": 128.06591796875,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.863448274546656,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "+ $985.39",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 436.67901611328125,
+              "width": 36.738006591796875,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "en los últimos 12 meses:",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 443.9404296875,
+              "width": 80.19900131225586,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Monto de Intereses",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 447.47900390625,
+              "width": 74.27590942382812,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.767058821285472,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "+ $0.00",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 447.47900390625,
+              "width": 27.37799072265625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Monto de anualidad o comisiones por",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 453.5404357910156,
+              "width": 120.01308822631836,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$ 1,230.00",
+            "bbox": {
+              "x": 186.97999572753906,
+              "y": 453.5404357910156,
+              "width": 34.68455505371094,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "administración pagadas en los último 12 meses:",
+            "bbox": {
+              "x": 19.200000762939453,
+              "y": 463.14044189453125,
+              "width": 154.40818405151367,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Monto de comisiones",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 458.2790222167969,
+              "width": 77.91299438476562,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "+ $0.00",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 458.2790222167969,
+              "width": 27.37799072265625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "IVA de Intereses y comisiones",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 469.0790100097656,
+              "width": 108.251953125,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "+ $0.00",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 469.0790100097656,
+              "width": 27.37799072265625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "TASA DE INTERES ANUAL",
+            "bbox": {
+              "x": 140.75999450683594,
+              "y": 481.80792236328125,
+              "width": 90.703857421875,
+              "height": 9.84613037109375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.064000129699707,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Pagos y abonos",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 479.8789978027344,
+              "width": 56.447998046875,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "-",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 479.8789978027344,
+              "width": 3.1409912109375,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$67,796.35",
+            "bbox": {
+              "x": 475.5400085449219,
+              "y": 479.8789978027344,
+              "width": 41.895050048828125,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "CAT",
+            "bbox": {
+              "x": 25.70400047302246,
+              "y": 486.60791015625,
+              "width": 14.740991592407227,
+              "height": 9.84613037109375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.064000129699707,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "ORDINARIA FIJA",
+            "bbox": {
+              "x": 163.44000244140625,
+              "y": 491.46044921875,
+              "width": 58.5714111328125,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "PAGO PARA NO GENERAR INTERESES",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 490.67901611328125,
+              "width": 147.0419921875,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display,Bold",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "= $32,446.69",
+            "bbox": {
+              "x": 432.82000732421875,
+              "y": 490.67901611328125,
+              "width": 51.246002197265625,
+              "height": 10.988983154296875
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.669999996821085,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "28.86%",
+            "bbox": {
+              "x": 27.576000213623047,
+              "y": 502.8164367675781,
+              "width": 45.7703971862793,
+              "height": 17.142852783203125
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 14.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "sin IVA",
+            "bbox": {
+              "x": 79.2959976196289,
+              "y": 502.8164367675781,
+              "width": 42.90624237060547,
+              "height": 17.142852783203125
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 14.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "27.36%",
+            "bbox": {
+              "x": 163.49000549316406,
+              "y": 502.8164367675781,
+              "width": 45.557037353515625,
+              "height": 17.142852783203125
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 14.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Compara tu tarjeta",
+            "bbox": {
+              "x": 24.983999252319336,
+              "y": 533.2404327392578,
+              "width": 68.81435585021973,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "https://tarjetas.condusef.gob.mx/Index.php",
+            "bbox": {
+              "x": 20.639999389648438,
+              "y": 547.6089935302734,
+              "width": 158.29200744628906,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "https://comparador.banxico.org.mx/",
+            "bbox": {
+              "x": 320.7099914550781,
+              "y": 547.6089935302734,
+              "width": 131.99395751953125,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "MENSAJES IMPORTANTES",
+            "bbox": {
+              "x": 25.70400047302246,
+              "y": 570.5904388427734,
+              "width": 93.80268287658691,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "NIVEL DE USO DE TU TARJETA",
+            "bbox": {
+              "x": 290.1099853515625,
+              "y": 570.3204345703125,
+              "width": 106.875732421875,
+              "height": 9.81683349609375
+            },
+            "font_name": "Aptos,Bold",
+            "font_size": 8.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Saldo cargos regulares:",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 588.9290008544922,
+              "width": 84.4019775390625,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$32,446.69",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 588.9290008544922,
+              "width": 45.134979248046875,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Saldo cargos a meses:",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 599.7289886474609,
+              "width": 81.24298095703125,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$19,941.16",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 599.7289886474609,
+              "width": 45.134979248046875,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Saldo deudor total:",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 610.5289916992188,
+              "width": 75.9559326171875,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 8.583157890721372,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$ 52,387.85",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 610.5289916992188,
+              "width": 43.686004638671875,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Límite de crédito:",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 621.3289947509766,
+              "width": 62.990997314453125,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$ 100,000.00",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 621.3289947509766,
+              "width": 48.365997314453125,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Crédito disponible:",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 632.1289978027344,
+              "width": 68.77801513671875,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$ 47,612.15",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 632.1289978027344,
+              "width": 43.686004638671875,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Crédito disponible para disposiciones",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 642.9290008544922,
+              "width": 136.07098388671875,
+              "height": 10.989006042480469
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$ 47,612.15",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 642.9290008544922,
+              "width": 43.686004638671875,
+              "height": 10.989006042480469
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "de efectivo:",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 653.72900390625,
+              "width": 42.03900146484375,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Crédito disponible para transferencia",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 664.5290069580078,
+              "width": 134.15399169921875,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "$0.00",
+            "bbox": {
+              "x": 435.70001220703125,
+              "y": 664.5290069580078,
+              "width": 20.907012939453125,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "de saldo de otras tarjetas:",
+            "bbox": {
+              "x": 283.6300048828125,
+              "y": 675.3329925537109,
+              "width": 93.7080078125,
+              "height": 10.989006042480469
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "L 620 P220 B528851 040825 06 1 DE 10 P.M. 6.65% D.C. 31 T.I. 100220.L6-PRDX220B528851.OD.0804.01.DFOR.11",
+            "bbox": {
+              "x": 19.488000869750977,
+              "y": 707.6940002441406,
+              "width": 299.0260066986084,
+              "height": 7.3260040283203125
+            },
+            "font_name": "Aptos",
+            "font_size": 6.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": ".29% P220",
+            "bbox": {
+              "x": 320.3379821777344,
+              "y": 707.6940002441406,
+              "width": 27.654022216796875,
+              "height": 7.3260040283203125
+            },
+            "font_name": "Aptos",
+            "font_size": 6.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Notas:",
+            "bbox": {
+              "x": 17.856000900268555,
+              "y": 724.150463104248,
+              "width": 24.274560928344727,
+              "height": 11.018306732177734
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.02400016784668,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Todos los importes están expresados en moneda nacional y redondeados a dos decimales.",
+            "bbox": {
+              "x": 17.856000900268555,
+              "y": 734.9970016479492,
+              "width": 328.4370594024658,
+              "height": 10.988998413085938
+            },
+            "font_name": "Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "1",
+            "bbox": {
+              "x": 490.9200134277344,
+              "y": 738.2610015869141,
+              "width": 4.805999755859375,
+              "height": 10.98900032043457
+            },
+            "font_name": "Aptos",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "de 8",
+            "bbox": {
+              "x": 501.82000732421875,
+              "y": 735.6734390258789,
+              "width": 20.04864501953125,
+              "height": 13.479841232299805
+            },
+            "font_name": "Aptos",
+            "font_size": 11.039999961853027,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "Ver notas en la sección “NOTAS ACLARATORIAS” en este estado de cuenta.",
+            "bbox": {
+              "x": 17.847000122070312,
+              "y": 745.7969970703125,
+              "width": 276.0029754638672,
+              "height": 10.989002227783203
+            },
+            "font_name": "BCDIEE+Aptos Display",
+            "font_size": 9.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": "L 620 P220 B528851 040825 06 1 DE 10 P.M. 6.65% D.C. 31 T.I. 100220.L6-PRDX220B528851.OD.0804.01.DFOR.11",
+            "bbox": {
+              "x": 19.488000869750977,
+              "y": 766.2300004959106,
+              "width": 299.0260066986084,
+              "height": 7.325999736785889
+            },
+            "font_name": "Aptos",
+            "font_size": 6.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        },
+        {
+          "base": {
+            "text": ".29% P220",
+            "bbox": {
+              "x": 320.3379821777344,
+              "y": 766.2300004959106,
+              "width": 27.654022216796875,
+              "height": 7.325999736785889
+            },
+            "font_name": "Aptos",
+            "font_size": 6.0,
+            "rotation": 0.0,
+            "markup": null,
+            "page_number": 1,
+            "from_ocr": false,
+            "confidence": 1.0
+          },
+          "snap": null,
+          "left_anchor": null,
+          "right_anchor": null,
+          "center_anchor": null,
+          "is_dup": false,
+          "from_ocr": false,
+          "column_index": null,
+          "line_index": null
+        }
+      ],
+      "text": "    BSSB Bank\n                                                                                                            GUADALUPE PEPITA PEPITA\n    Estado de Cuenta                                                                                        PARQUE LIRA S/N\n    Tarjeta de Crédito BSSB                                                                                SAN MIGUEL CHAPULTEPEC\n                                                                                                            11850 CDMX, CDMX C.R.00001\n    Resumen M.N.    Fecha de Corte 04 de ago 2025\n    Periodo                                5-jul-2025 al 04-ago-2025\n    Número de días en el periodo:        31 días                            Número de sucursal                   910\n    Fecha límite de pago                  lunes, 25-ago-2025                  Número de Tarjeta                    4567 8901 2345 6789\n    Pago para no generar intereses         $32,446.69                          CLABE Interbancaria                   9876543210123\n    Pago mínimo + compras y cargos        $3,145.39                           Número de cliente                    99887766\n    diferidos a meses:                                                         RFC                                   PEPG780620225\n    Pago mínimo:                          $2,160.00\n    Cuanto pagarías por tus compras regulares\n    Si pagas mensualmente                                                      ... terminarías de pagar en          ... y pagarías de intereses\n         El pago mínimo              $2,160.00      11 meses    $7,005.04\n     2 veces el pago mínimo          $4,320.00       5 meses    $2,803.02\n     5 veces el pago mínimo         $10,800.00       2 meses     $805.31\nEl pago para no generar intereses    $32,446.69    Este periodo    $0.00\n    Esta tabla te ayuda a entender el impacto de tus pagos en el costo y la duración de tu deuda, asumiendo que no realizarás más\n    disposiciones de efectivo, que harás los pagos de tu tarjeta a tiempo y que la tasa de interés de la tarjeta no cambia. Los c\n    consideran el saldo pendiente de compras o cargos diferidos a meses ni las comisiones que se pudieran generar por anualidad,\n    administración o por el uso que se haga de la tarjeta\n    INDICADORES DEL COSTO ANUAL DE LA TARJETA    RESUMEN DE CARGOS Y ABONOS DEL PERIODO\n    Monto de intereses pagados                      $9.81           Adeudo del periodo anterior                            = $67,796.35\n    en los últimos 12 meses:                                       Cargos regulares (no a meses)                          + $31,461.30\n    Monto de comisiones totales pagadas             $ 1,272.50      Cargos compras a meses (capital)                       + $985.39\n    en los últimos 12 meses:                                       Monto de Intereses                                     + $0.00\n    Monto de anualidad o comisiones por             $ 1,230.00      Monto de comisiones                                    + $0.00\n    administración pagadas en los último 12 meses:\n                                                                    IVA de Intereses y comisiones                          + $0.00\n    TASA DE INTERES ANUAL                                           Pagos y abonos                                         -    $67,796.35\n    CAT                                    ORDINARIA FIJA           PAGO PARA NO GENERAR INTERESES = $32,446.69\n    28.86% sin IVA                         27.36%\n    Compara tu tarjeta\n    https://tarjetas.condusef.gob.mx/Index.php    https://comparador.banxico.org.mx/\n    MENSAJES IMPORTANTES    NIVEL DE USO DE TU TARJETA\n                                                                    Saldo cargos regulares:                                $32,446.69\n                                                                    Saldo cargos a meses:                                  $19,941.16\n                                                                    Saldo deudor total:                                    $ 52,387.85\n                                                                    Límite de crédito:                                   $ 100,000.00\n                                                                    Crédito disponible:                                   $ 47,612.15\n                                                                    Crédito disponible para disposiciones                 $ 47,612.15\n                                                                    de efectivo:\n                                                                    Crédito disponible para transferencia                 $0.00\n                                                                    de saldo de otras tarjetas:\n    L 620 P220 B528851 040825 06 1 DE 10 P.M. 6.65% D.C. 31 T.I. 100220.L6-PRDX220B528851.OD.0804.01.DFOR.11.29% P220\n    Notas:\n    Todos los importes están expresados en moneda nacional y redondeados a dos decimales.    1 de 8\n    Ver notas en la sección “NOTAS ACLARATORIAS” en este estado de cuenta.\n    L 620 P220 B528851 040825 06 1 DE 10 P.M. 6.65% D.C. 31 T.I. 100220.L6-PRDX220B528851.OD.0804.01.DFOR.11.29% P220",
+      "images": [],
+      "metadata": {
+        "rotation": 0.0,
+        "column_count": 0,
+        "language": null,
+        "extra": {}
+      }
+    }
+  ],
+  "config": {
+    "y_tolerance": 3.0,
+    "anchor_precision": 0.25,
+    "ocr_enabled": true,
+    "ocr_only_on_images": true,
+    "ocr_confidence_threshold": 0.1,
+    "max_images_per_page": 10,
+    "text_sparsity_threshold": 0.3,
+    "overlap_threshold": 0.5,
+    "detect_columns": true,
+    "handle_rotation": true,
+    "output_format": "json",
+    "max_pages": 1,
+    "target_pages": null
+  },
+  "stats": {
+    "total_time_ms": 157.366167,
+    "parse_time_ms": 157.013542,
+    "ocr_time_ms": 0.0,
+    "projection_time_ms": 0.323,
+    "text_items_count": 121,
+    "images_processed": 0,
+    "ocr_results_count": 0,
+    "duplicates_removed": 0
+  }
+}
