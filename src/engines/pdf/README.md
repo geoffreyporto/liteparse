@@ -74,6 +74,38 @@ This allows targeted OCR replacement of only the corrupted text while preserving
 - **Stores PDF path and data**: Keeps both the file path (when available) and the raw `Uint8Array` data for PDFium rendering. Buffer input skips file reads entirely.
 - **Filters off-page items**: Removes text with negative coords or beyond page bounds
 - **Zero-size filtering**: Skips text items with 0 width/height
+- **Delegates normalization**: `PdfJsEngine.extractPage()` now delegates the page-shape normalization to a shared internal helper (`page-normalization.ts`) so future engines can target the same internal contract.
+
+### page-normalization.ts
+**Shared internal page-normalization boundary contract (`v1`).**
+
+This helper is the explicit boundary for transforming raw engine text extraction
+into LiteParse's normalized `PageData` text payload used by `src/processing/*`.
+
+**Contract version:**
+- `NORMALIZED_PAGE_CONTRACT_VERSION = "v1"`
+
+**Input boundary (`PdfViewportLike` + `PdfTextItemLike[]`):**
+- viewport: `{ width, height, transform }`
+- text item: `{ str, transform, width, height, fontName? }`
+
+**Output boundary (`NormalizedPageContractV1`):**
+- `width`, `height`
+- `textItems[]` with stable fields: `str`, `x`, `y`, `width`, `height`, `w`, `h`, `r`, `fontName`, `fontSize`
+- optional `garbledTextRegions[]` (`{x,y,width,height}`) for targeted OCR
+
+**Invariants (v1):**
+1. Zero-size text items are excluded.
+2. Off-page text items are excluded.
+3. Garbled font output is excluded from `textItems` and added to `garbledTextRegions`.
+4. Rotation is normalized to `[0, 360)`.
+5. Coordinate output is viewport-space (top-left origin expected by current processing pipeline).
+
+**Test boundary (focused):**
+- `src/engines/pdf/page-normalization.test.ts`
+  - verifies v1 shape stability,
+  - verifies filtering rules,
+  - verifies garbled-region extraction behavior.
 
 ---
 
